@@ -8,7 +8,7 @@
 |---|---|
 | Product | CareerCraft SA |
 | Product type | South Africa-first digital career development platform |
-| Project team | Lwandile Mangali, Sello Makhunyane, Livhuwani Madhavha (spelling to confirm against logbook) and Lerato Motsweni |
+| Project team | Lwandile Mangali, Sello Den Makunyane, Livhuwani Madavha and Lerato Getrude Motshweni |
 | Assessment | PRP370 — Project Presentation 3, Assessment 2 |
 | Repository | [Lwando6/CareerCraft](https://github.com/Lwando6/CareerCraft) |
 | Live application | [careercraft-sa.netlify.app](https://careercraft-sa.netlify.app) |
@@ -36,7 +36,7 @@ These capabilities are supported by repository files and commit messages. A code
 
 ### Boundaries and constraints
 
-- CareerCraft was developed as a team project. The supplied CareerCraft Agile Team Charter identifies four team members and assigns primary roles. The team charter source uses the spelling “Livhuwani Madhavha”, while the separate team logbook uses “Livhuwani Madavha”; confirm the correct spelling with the team before final submission.
+- CareerCraft was developed as a team project. The team's Agile Team Charter (version 1.0, approved 4 May 2026) identifies four team members and assigns primary roles. This portfolio uses the spellings Lwandile Mangali confirmed: Sello Den Makunyane, Lerato Getrude Motshweni and Livhuwani Madavha. The charter document spells two names differently (Sello Den Makunyane, Lerato Getrude Motshweni).
 - CareerCraft is an evolving product. Features must be labelled accurately as implemented, in progress or planned.
 - AI-generated career content must be reviewed by the user and must not invent qualifications, work experience or achievements.
 - Secrets and API credentials must not be committed to the public repository.
@@ -45,7 +45,7 @@ These capabilities are supported by repository files and commit messages. A code
 
 ## 4. Team working agreements
 
-The supplied CareerCraft Agile Team Charter records shared responsibilities, communication practices, working agreements, a definition of ready/done and risk responses. The principles below summarise those source artefacts. Confirm that the team still agrees with them before treating this page as the approved current charter.
+The supplied CareerCraft Agile Team Charter records shared responsibilities, communication practices, working agreements, a definition of ready/done and risk responses. The principles below summarise those source artefacts. The source charter was approved by all four team members on 4 May 2026 (version 1.0).
 
 | Principle | Working agreement | How I can demonstrate it |
 |---|---|---|
@@ -59,14 +59,14 @@ The supplied CareerCraft Agile Team Charter records shared responsibilities, com
 
 ## 5. Roles and responsibilities
 
-The source Agile Team Charter assigns the following primary roles. These are team responsibilities, not claims that every member completed every task. Confirm the names and role assignments with the team before approval.
+The source Agile Team Charter assigns the following primary roles. These are team responsibilities, not claims that every member completed every task. The role assignments match the approved charter; the names use the spellings confirmed by Lwandile.
 
 | Team member / primary role | Responsibility recorded in the source charter |
 |---|---|
 | Lwandile Mangali — Product Owner and Project Manager | Own product vision and backlog; prioritise user value; coordinate sprints; approve increments; manage stakeholders and project risks. |
-| Sello Makhunyane — Lead Developer and Technical Coordinator | Guide technical implementation; integrate front-end and back-end work; review code; support deployment, security and defect resolution. |
-| Livhuwani Madhavha — UX/UI Designer and Front-end Developer | Map user journeys; create accessible interfaces; maintain visual consistency; implement responsive components and usability improvements. |
-| Lerato Motsweni — Business Analyst and Quality Assurance Lead | Refine requirements and acceptance criteria; maintain traceability; coordinate testing; document defects, evidence and review outcomes. |
+| Sello Den Makunyane — Lead Developer and Technical Coordinator | Guide technical implementation; integrate front-end and back-end work; review code; support deployment, security and defect resolution. |
+| Livhuwani Madavha — UX/UI Designer and Front-end Developer | Map user journeys; create accessible interfaces; maintain visual consistency; implement responsive components and usability improvements. |
+| Lerato Getrude Motshweni — Business Analyst and Quality Assurance Lead | Refine requirements and acceptance criteria; maintain traceability; coordinate testing; document defects, evidence and review outcomes. |
 
 ## 6. Definition of done
 
