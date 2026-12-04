@@ -4,7 +4,7 @@
 
 ## 1. Purpose and evidence approach
 
-This assessment also draws on the existing **CareerCraft Agile Team Logbook, 1 June–30 September 2026** (version 1.0, dated 27 October 2026), which records four initiation weeks and 14 delivery sprints. That source distinguishes documented entries from reconstructed entries and evidence still to verify. Trello was used partially; the source logbook refers to some Trello/taskboard artefacts, but not every sprint has a complete Trello export attached.
+This assessment also draws on the existing **CareerCraft Agile Team Logbook, 1 June–30 September 2026** (version 1.0, dated 27 October 2026), which records four initiation weeks and 14 delivery sprints. That source distinguishes documented entries from reconstructed entries and evidence still to verify. Trello was used partially; the source logbook refers to some Trello/taskboard artefacts, but not every sprint has a complete Trello export attached. Screenshots of 12 sprint cards are in the [evidence folder](./evidence/evidence-index.md). That board was reconstructed from the team's sprint plan and records and was not logged live.
 
 This page cross-references the source logbook with the dated CareerCraft GitHub commit history. Commit dates and messages demonstrate recorded code changes; they do not, by themselves, prove a daily stand-up, sprint ceremony, user test or acceptance result. Keep the source logbook's labels: **Documented**, **Reconstructed — confirm with project evidence**, and **To verify**. See the [Sprint Backlog](./sprint-backlog.md) for the 14-sprint index and evidence checklist.
 
@@ -129,7 +129,7 @@ The source CareerCraft Agile Team Logbook records four initiation weeks followed
 
 ### Trello usage
 
-Trello was used partially. The source logbook references a Trello export and ownership record for the 22 July Sprint 4 backlog-refinement activity. The actual export is not embedded in the source logbook available for this portfolio, so it is listed as an outstanding evidence item rather than claimed as attached.
+Trello was used partially. The source logbook references a Trello export and ownership record for the 22 July Sprint 4 backlog-refinement activity. The Sprint 4 card (due 24 July) is attached as [sprint-04.jpg](./evidence/sprint-04.jpg). It does not show activity history, so it does not prove the 22 July date. The 22 July export itself has not been recovered.
 
 See [Trello Evidence — Partial Use](./trello-evidence.md) for the evidence register and upload checklist.
 
@@ -137,11 +137,11 @@ See [Trello Evidence — Partial Use](./trello-evidence.md) for the evidence reg
 
 The source logbook identifies:
 - Lwandile Mangali — Product Owner and Project Manager.
-- Sello Makhunyane — Lead Developer and Technical Coordinator.
+- Sello Den Makunyane — Lead Developer and Technical Coordinator.
 - Livhuwani Madavha — UX/UI Designer and Front-end Developer.
-- Lerato Motsweni — Business Analyst and Quality Assurance Lead.
+- Lerato Getrude Motshweni — Business Analyst and Quality Assurance Lead.
 
-These roles are reproduced from the source logbook. Confirm them with the team before final submission.
+These roles match the approved Agile Team Charter (4 May 2026). The names use the spellings confirmed by Lwandile.
 
 ### Reflection note
 
