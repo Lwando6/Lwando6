@@ -38,15 +38,15 @@ If only part of the board is accessible, state which lists/cards are available a
 - A reconstructed board created now must be labelled as reconstructed from the source logbook, sprint plan and repository history. The board here is reconstructed in that way.
 - Do not expose private team information, access tokens or unrelated personal data in public screenshots.
 
-## 5. Personal reflection prompts
+## 5. Personal reflection
 
-Complete these in your own words:
+My answers:
 
-- Which parts of CareerCraft planning did I track in Trello?
-- Which parts did I manage through meetings, messages, GitHub, Figma or other tools?
-- What made Trello useful for the team?
-- What information was missing or not consistently updated?
-- What would I change to make the board a more reliable Agile evidence source?
+- **Which parts of CareerCraft planning did I track in Trello?** The sprint cards in the evidence folder list the tasks, named owners and acceptance criteria for each sprint. In Sprint 4 I used Trello to refine the product backlog: we improved the user stories, updated task descriptions, reorganised priorities and assigned an owner to every item.
+- **Which parts did I manage through meetings, messages, GitHub, Figma or other tools?** My daily stand-up entries and taskboard notes for Sprints 4 and 5 are in the logbook documents in the evidence folder. Team meetings were used to review the lecturer's feedback and to hold the Sprint 4 backlog review on 23 July. Design work was in Figma, and code changes are recorded in the CareerCraft GitHub commits.
+- **What made Trello useful for the team?** It gave the team one place to see each sprint's tasks, owners and acceptance criteria. In Sprint 4 it let us check that every backlog item had an owner and that the board matched each member's responsibilities.
+- **What information was missing or not consistently updated?** The board shown in this portfolio was rebuilt afterwards from the sprint plan, logbook and repository history, so it was not updated live. The card screenshots show no activity history and do not prove when a card was created or moved. Cards for Sprints 3 and 6 are not provided, and the stand-up entries for sprints other than 4 and 5 are not in the evidence folder.
+- **What would I change to make the board a more reliable Agile evidence source?** I would create the board in the first sprint and update cards as the work happens. I would link each card to its user story and to the commit or Figma evidence, and record the review and retrospective outcome on the card at the end of each sprint.
 
 ---
 [← Portfolio home](./)

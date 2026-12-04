@@ -18,7 +18,7 @@ This page cross-references the source logbook with the dated CareerCraft GitHub 
 - **Related backlog items:** PB-01, PB-02, PB-09.
 - **What this record demonstrates:** The initial product foundation and early focus on user access and career document creation.
 - **Planning/stand-up record:** Not present in the commit history.
-- **Learning/reflection to complete:** [Add what you found difficult while setting up the first connected workflows and how you addressed it.]
+- **Learning/reflection:** The commits for this day set up the repository, the core pages, authentication files with Supabase, the resume editor and the payment and subscription flow at the same time. I did not keep notes on a specific difficulty, so I am not describing one. What I learned is that sign-in, saving and payments depend on each other, so the foundation has to work before more features are added on top.
 
 ### 15 September 2026 — CV workflow and LinkedIn tools
 
@@ -31,7 +31,7 @@ This page cross-references the source logbook with the dated CareerCraft GitHub 
 - **Related backlog items:** PB-02, PB-06, PB-07, PB-08.
 - **What this record demonstrates:** Expansion from basic career pages into connected career-development workflows.
 - **Planning/stand-up record:** Not present in the commit history.
-- **Learning/reflection to complete:** [Explain why the modular CV approach was useful and what you learned while developing the LinkedIn tools.]
+- **Learning/reflection:** The Tech CV concept was replaced by a modular My CV and a prompt builder, which let the CV be built from separate parts instead of one fixed layout. The LinkedIn profile audit, post generator and text-only posts were added the same day. The commit messages do not record why I made the change, so I am not adding a reason beyond what the commits show.
 
 ### 16 September 2026 — Integration refinement and portfolio functionality
 
@@ -44,7 +44,7 @@ This page cross-references the source logbook with the dated CareerCraft GitHub 
 - **Related backlog items:** PB-03, PB-04, PB-05, PB-08.
 - **What this record demonstrates:** Work on persistence, external integrations and reliability.
 - **Planning/stand-up record:** Not present in the commit history.
-- **Learning/reflection to complete:** [Describe a specific integration issue you encountered, what you tried and the outcome.]
+- **Learning/reflection:** One of the commits changed the AI integration and its error handling, which shows that calls to the AI provider could fail and needed to be handled. I did not keep notes on the specific failure, so I am not describing one. Sprint 13 on the board, "AI provider hardening and error recovery", covers the same area.
 
 ### 22 September 2026 — GitHub project selection refinement
 
@@ -54,7 +54,7 @@ This page cross-references the source logbook with the dated CareerCraft GitHub 
 - **Related backlog item:** PB-05.
 - **What this record demonstrates:** Iterative refinement of a user journey rather than treating the first implementation as final.
 - **Planning/stand-up record:** Not present in the commit history.
-- **Learning/reflection to complete:** [Explain why showing selected projects before adding them matters to the user and whether you observed or anticipated this need.]
+- **Learning/reflection:** Showing the selected projects before adding them lets the user check the choice before it changes their CV. This commit refines the GitHub project feature from 16 September, so the first version was not treated as final. I have no recorded user feedback asking for this change, so this is a need I anticipated, not one I observed.
 
 ### 28 September 2026 — Resume options, document generation and subscription access
 
@@ -68,7 +68,7 @@ This page cross-references the source logbook with the dated CareerCraft GitHub 
 - **Related backlog items:** PB-04, PB-08, PB-09.
 - **What this record demonstrates:** Continued product expansion and attention to monetisation/access rules.
 - **Planning/stand-up record:** Not present in the commit history.
-- **Learning/reflection to complete:** [Explain how you balanced new features with subscription rules and what you would test before release.]
+- **Learning/reflection:** These commits add subscription access enforcement together with a custom resume option, tiered layouts and AI document generation, so each new feature also needed an access rule (the live site has Free, Starter and Pro plans). Before release I would test that a free user cannot open paid layouts or features and that a paid user can. That testing is not recorded here.
 
 ## 3. Logbook summary
 
@@ -103,13 +103,13 @@ Going forward, I should record the goal before each work session, the tasks sele
 
 My Sprint 4 and Sprint 5 stand-up entries are my own record of that work. In Sprint 4 (21 to 24 July 2026) I recorded refining the Trello product backlog with the team and assigning owners, and the problems we met: overlapping tasks, and the need for a shared understanding of the lecturer's recommendations. In Sprint 5 (28 to 31 July 2026) I recorded facilitating sprint planning, presenting the dark prototype to the lecturer on 29 July and hearing that it was too dark and hard to read. I then delegated the colour revision: Lerato researched accessible colours and contrast, Sello updated the CV builder and dashboard screens, Livhuwani updated the job-matching and profile screens, and I coordinated and updated the backlog. The records are the [Sprint 4 taskboard and logbook](./evidence/sprint-04-taskboard-and-logbook.docx) and the [Sprint 5 taskboard and logbook](./evidence/sprint-05-taskboard-and-logbook.docx). What I would do differently is keep the same daily detail for the later technical sprints, so that the logbook explains the decisions behind the commits and not only their dates.
 
-## 6. Retrospective prompts to complete
+## 6. Retrospective
 
-- What went well during the development period?
-- What caused delays or required rework?
-- Which feature changed most after initial implementation?
-- What did I learn about breaking work into smaller tasks?
-- What one process improvement will I apply next?
+- **What went well during the development period?** The team delivered the pitch on 15 July. In Sprint 5 we turned the lecturer's feedback into a brighter prototype within the same week (29 to 31 July). The September commits record authentication, CV editing and saving, LinkedIn tools and subscription access.
+- **What caused delays or required rework?** Overlapping exam commitments limited rehearsal time before the pitch. Overlapping tasks needed discussion before owners were set in Sprint 4. The dark prototype had to be recoloured in Sprint 5, and shared Figma styles made that slower.
+- **Which feature changed most after initial implementation?** The CV workflow. The Tech CV concept was replaced by the modular My CV and prompt builder on 15 September, and CV saving and template access changed on 16 September. The GitHub project selection was refined again on 22 September.
+- **What did I learn about breaking work into smaller tasks?** In Sprint 4, work was easier to assign once each backlog item was split into tasks with one owner. The overlaps appeared where tasks had not been split clearly.
+- **What one process improvement will I apply next?** I will keep the Trello board and stand-up notes up to date during each sprint, and link each card to its user story and to commit or Figma evidence.
 
 ---
 [← Portfolio home](./)
