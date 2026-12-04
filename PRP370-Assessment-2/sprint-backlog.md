@@ -32,6 +32,8 @@ The fact that Trello was used partially does not mean every sprint has a complet
 | 13 | 21–25 Sep 2026 | AI integration hardening: validate the Gemini provider integration, response parsing, safe logs and error handling. | Reconstructed — confirm against project evidence |
 | 14 | 28–30 Sep 2026 | Subscription entitlements and portfolio integration: connect GitHub project selection to CVs and define plan-access/payment-ready flows. | Reconstructed from September implementation evidence — team confirmation required |
 
+Trello sprint card screenshots (Sprints 1, 2, 4, 5, 7 to 14) are listed in the [evidence index](./evidence/evidence-index.md). The Trello board was reconstructed from the team's sprint plan and records and was not logged live.
+
 **Important:** A reconstructed sprint entry is a useful planning/history record, not proof that every listed task was completed exactly as written. Confirm its dates, owners, task statuses and review outcome against original records before final submission.
 
 ## 3. Detailed sprint taskboards
@@ -68,7 +70,7 @@ The fact that Trello was used partially does not mean every sprint has a complet
 
 **Recorded increment:** Refined Product Backlog, updated priorities/statuses, assigned task ownership and implementation-ready design backlog.
 
-**Trello reference in source logbook:** The 22 July entry identifies “Trello export; ownership record” as an evidence field. The export itself is not embedded in the source document or this repository yet. Add the actual export/screenshot if available.
+**Trello reference in source logbook:** The 22 July entry identifies “Trello export; ownership record” as an evidence field. The Sprint 4 card (due 24 July) is attached as [sprint-04.jpg](./evidence/sprint-04.jpg). It shows the tasks, owners and acceptance criteria. It does not show activity history, so it does not prove the 22 July date. The 22 July export itself has not been recovered.
 
 ### Sprint 5 — User-interface prototype and accessibility redesign
 
@@ -83,6 +85,8 @@ The fact that Trello was used partially does not mean every sprint has a complet
 | Update CV builder and dashboard components | Sello |
 | Research colour contrast and accessible palette guidance | Lerato |
 | Consolidate screens and coordinate lecturer review | Whole team |
+
+**Note:** The job-matching screens in this sprint are wireframes and prototype designs. Job matching is not one of the implemented product features described in this portfolio.
 
 **Recorded review outcome:** The lecturer considered the dark theme too heavy; the team revised the palette and completed an internal walkthrough.
 
@@ -102,7 +106,7 @@ The fact that Trello was used partially does not mean every sprint has a complet
 | Draft Brand Guideline and connect GitHub buttons | Lwandile |
 | Complete full-team walkthrough | Whole team |
 
-**Recorded increment:** First-class prototype showcase, bright colour system, CareerCraft logo, Free Tier option, Brand Guideline and functional GitHub repository links.
+**Recorded increment:** First-class prototype showcase, bright colour system, CareerCraft logo, Free Tier option, Brand Guideline and functional GitHub repository links. The current brand guidelines page is at [careercraft-sa.netlify.app/branding](https://careercraft-sa.netlify.app/branding), with a screenshot in [brand-guidelines-page.png](./evidence/brand-guidelines-page.png).
 
 ### Sprints 1–2 and 7–14
 
@@ -125,17 +129,17 @@ The following later code commits provide a separate implementation trail. They d
 
 ## 5. Trello evidence — partial use
 
-You confirmed that Trello was used partially. The portfolio should therefore say exactly that: Trello was used for some planning/taskboard activity, while the available records do not yet establish a complete board history for all 14 sprints.
+Trello was used partially, for some planning and taskboard activity. The board in the evidence folder was reconstructed from the team's sprint plan and records and was not logged live. Sprint card screenshots are attached for Sprints 1, 2, 4, 5 and 7 to 14. Sprints 3 and 6 are not provided, and the available records do not establish a complete board history for all 14 sprints.
 
 | Evidence ID | What to attach | Current status |
 |---|---|---|
 | TR-01 | Trello board screenshot showing board name, lists and cards | To add |
-| TR-02 | Export or screenshots of Sprint 4 backlog refinement/ownership around 22 July | Referenced by source logbook; actual artefact not yet attached |
-| TR-03 | Any available Sprint 3, 5 or 6 taskboard screenshots | To add if available |
-| TR-04 | Trello activity/card history with dates and members, if available | To add if available |
+| TR-02 | Export or screenshots of Sprint 4 backlog refinement/ownership around 22 July | Sprint 4 card attached ([sprint-04.jpg](./evidence/sprint-04.jpg), due 24 July). It shows no activity history, so it does not prove the 22 July date. |
+| TR-03 | Any available Sprint 3, 5 or 6 taskboard screenshots | Sprint 5 card attached ([sprint-05.jpg](./evidence/sprint-05.jpg)). Sprints 3 and 6 not provided. |
+| TR-04 | Trello activity/card history with dates and members, if available | Not available. The board was reconstructed. |
 | TR-05 | Any later/earlier cards that link sprint work to CareerCraft implementation | To add if available |
 
-Do not create retrospective Trello cards and present them as original historical records. If you recreate a board now for clarity, label it **reconstructed from the project logbook and Git history** and keep the original evidence separate.
+The Trello board in the evidence folder is a reconstruction. It is labelled as **reconstructed from the team's sprint plan and records** and is not presented as an original historical record.
 
 ## 6. Proposed sprint plan for remaining verification work
 
@@ -145,7 +149,7 @@ This is a current proposed plan, not a historical sprint from June–September 2
 
 | Task ID | Task | Acceptance / completion evidence | Status |
 |---|---|---|---|
-| EV-01 | Export or screenshot the existing Trello board and relevant cards. | Original board name, lists, card titles and visible dates/owners captured. | To do |
+| EV-01 | Export or screenshot the existing Trello board and relevant cards. | Original board name, lists, card titles and visible dates/owners captured. | In progress: 12 sprint cards attached. Board overview and Sprints 3 and 6 outstanding. |
 | EV-02 | Confirm which source-logbook sprints have Trello records. | Each sprint labelled documented, partially evidenced or reconstructed. | To do |
 | EV-03 | Link original Figma prototype and brand artefacts. | Working Figma links or dated exports attached. | To do |
 | EV-04 | Link CareerCraft commits to the relevant backlog items. | Commit links support implementation activity without overstating testing. | In progress |
@@ -176,9 +180,9 @@ My use of Trello was partial. This means I should not imply that every task, dai
 
 ## 9. Final verification checklist
 
-- [ ] Confirm the team member names, roles and responsibilities.
-- [ ] Attach the original Trello board screenshot/export that is available.
-- [ ] Verify Sprint 4's referenced 22 July Trello export/ownership record, if it can be recovered.
+- [x] Confirm the team member names, roles and responsibilities (names as confirmed by Lwandile; roles per the approved Agile Team Charter).
+- [x] Attach the available Trello sprint card screenshots (12 of 14; Sprints 3 and 6 outstanding).
+- [x] Sprint 4: card attached (due 24 July). The 22 July export referenced in the source logbook was not recovered.
 - [ ] Confirm reconstructed sprint dates, task owners and outcomes with the team.
 - [ ] Add Figma links/screenshots for prototype and brand work.
 - [ ] Add relevant CareerCraft commit links and product screenshots.
