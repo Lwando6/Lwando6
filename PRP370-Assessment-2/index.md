@@ -21,18 +21,29 @@ title: PRP370 Assessment 2
 
 This is one page. Every section below is shown in full, in order.
 
-1. [Agile Team Charter](#charter)
-2. [User Stories and Tasks](#user-stories)
-3. [Product Backlog](#product-backlog)
-4. [Sprint Backlog](#sprint-backlog)
-5. [Agile Logbook](#logbook)
-6. [Trello Evidence: Partial Use](#trello-evidence)
-7. [Evidence index](#evidence-index)
+1. [Evidence gallery: screenshots](#evidence-index)
    - [Trello sprint cards (Sprints 1 to 14)](#trello-cards)
    - [Brand guidelines](#brand-guidelines)
+   - [Business model canvas](#business-model-canvas)
+2. [Reflections](#reflections)
+   - [Agile Team Charter](#refl-charter)
+   - [User Stories and Tasks](#refl-user-stories)
+   - [Product Backlog](#refl-product-backlog)
+   - [Sprint Backlog](#refl-sprint-backlog)
+   - [Agile Logbook: reflection](#refl-logbook)
+   - [Agile Logbook: September entries](#refl-logbook-september)
+   - [Agile Logbook: retrospective](#refl-retro)
+   - [Agile Logbook: Trello and logbook note](#refl-logbook-note)
+   - [Trello Evidence: personal reflection](#refl-trello)
+3. [Part 1. Agile Team Charter](#charter)
+4. [Part 2. User Stories and Tasks](#user-stories)
+5. [Part 3. Product Backlog](#product-backlog)
+6. [Part 4. Sprint Backlog](#sprint-backlog)
+7. [Part 5. Agile Logbook](#logbook)
+8. [Part 6. Trello Evidence: Partial Use](#trello-evidence)
+9. [Supporting documents](#supporting-documents)
    - [Sprint 4 taskboard and logbook](#sprint-4-document)
    - [Sprint 5 taskboard and logbook](#sprint-5-document)
-   - [Business model canvas](#business-model-canvas)
    - [Evidence folder notes](#evidence-notes)
 
 ## Project selected: CareerCraft SA
@@ -85,6 +96,244 @@ The main professional portfolio remains at [lwando6.github.io/Lwando6](https://l
 
 ---
 
+<a id="evidence-index"></a>
+
+## Evidence gallery: screenshots
+
+Screenshots of Trello sprint cards from the CareerCraft SPRINT BACKLOG list, a screenshot of the CareerCraft brand guidelines page, Sprint 4 and Sprint 5 taskboard and logbook documents, and the business model canvas. Each screenshot shows only what is visible in it: the card title, tasks with named owners, acceptance criteria and the status shown.
+
+All items are shown on this page. The original files are also in the evidence folder of the repository. The Sprint 4 and Sprint 5 taskboard and logbook documents are shown further down, under [Supporting documents](#supporting-documents).
+
+Not yet provided: Sprint 3 and Sprint 6 cards. Related pages: [Trello Evidence](#trello-evidence), [Agile Logbook](#logbook).
+
+<a id="trello-cards"></a>
+
+### Trello sprint cards
+
+#### Sprint 1: Project foundation and problem validation
+
+![Trello card, Sprint 1: Project foundation and problem validation](evidence/sprint-01.jpg)
+
+File: [sprint-01.jpg](evidence/sprint-01.jpg). Linked section: [Sprint Backlog, Sprint 1](#sprint-backlog).
+
+#### Sprint 2: Business model and pitch preparation
+
+![Trello card, Sprint 2: Business model and pitch preparation](evidence/sprint-02.jpg)
+
+File: [sprint-02.jpg](evidence/sprint-02.jpg). Linked section: [Sprint Backlog, Sprint 2](#sprint-backlog).
+
+#### Sprint 4: Backlog refinement and sprint readiness
+
+![Trello card, Sprint 4: Backlog refinement and sprint readiness](evidence/sprint-04.jpg)
+
+File: [sprint-04.jpg](evidence/sprint-04.jpg). Linked section: [Sprint Backlog, Sprint 4](#sprint-backlog).
+
+#### Sprint 5: User-interface prototype and accessibility redesign
+
+![Trello card, Sprint 5: User-interface prototype and accessibility redesign](evidence/sprint-05.jpg)
+
+File: [sprint-05.jpg](evidence/sprint-05.jpg). Linked section: [Sprint Backlog, Sprint 5](#sprint-backlog).
+
+#### Sprint 7: Brand system and responsive design readiness
+
+![Trello card, Sprint 7: Brand system and responsive design readiness](evidence/sprint-07.jpg)
+
+File: [sprint-07.jpg](evidence/sprint-07.jpg). Linked section: [Sprint Backlog, Sprint 7](#sprint-backlog).
+
+#### Sprint 8: Front-end foundation and navigation
+
+![Trello card, Sprint 8: Front-end foundation and navigation](evidence/sprint-08.jpg)
+
+File: [sprint-08.jpg](evidence/sprint-08.jpg). Linked section: [Sprint Backlog, Sprint 8](#sprint-backlog).
+
+#### Sprint 9: Authentication and career-profile foundation
+
+![Trello card, Sprint 9: Authentication and career-profile foundation](evidence/sprint-09.jpg)
+
+File: [sprint-09.jpg](evidence/sprint-09.jpg). Linked section: [Sprint Backlog, Sprint 9](#sprint-backlog).
+
+#### Sprint 10: Modular CV editor and template workflow
+
+![Trello card, Sprint 10: Modular CV editor and template workflow](evidence/sprint-10.jpg)
+
+File: [sprint-10.jpg](evidence/sprint-10.jpg). Linked section: [Sprint Backlog, Sprint 10](#sprint-backlog).
+
+#### Sprint 11: CV persistence and profile retrieval
+
+![Trello card, Sprint 11: CV persistence and profile retrieval](evidence/sprint-11.jpg)
+
+File: [sprint-11.jpg](evidence/sprint-11.jpg). Linked section: [Sprint Backlog, Sprint 11](#sprint-backlog).
+
+#### Sprint 12: LinkedIn AI tools and hosting stabilisation
+
+![Trello card, Sprint 12: LinkedIn AI tools and hosting stabilisation](evidence/sprint-12.jpg)
+
+File: [sprint-12.jpg](evidence/sprint-12.jpg). Linked section: [Sprint Backlog, Sprint 12](#sprint-backlog).
+
+#### Sprint 13: AI provider hardening and error recovery
+
+![Trello card, Sprint 13: AI provider hardening and error recovery](evidence/sprint-13.jpg)
+
+File: [sprint-13.jpg](evidence/sprint-13.jpg). Linked section: [Sprint Backlog, Sprint 13](#sprint-backlog).
+
+#### Sprint 14: Subscription entitlements and portfolio integration
+
+![Trello card, Sprint 14: Subscription entitlements and portfolio integration](evidence/sprint-14.jpg)
+
+File: [sprint-14.jpg](evidence/sprint-14.jpg). Linked section: [Sprint Backlog, Sprint 14](#sprint-backlog).
+
+<a id="brand-guidelines"></a>
+
+### Brand guidelines
+
+![CareerCraft brand guidelines page](evidence/brand-guidelines-page.png)
+
+Top of the CareerCraft Personal Brand Engineering page (mission and vision) at https://careercraft-sa.netlify.app/branding. The brand guidelines section sits below on the same page: logo, colour, typography, voice, imagery, digital standards. Linked section: [Sprint Backlog, Sprint 7](#sprint-backlog).
+
+<a id="business-model-canvas"></a>
+
+### Business model canvas
+
+Original file: [business-model-canvas.pptx](evidence/business-model-canvas.pptx). It is a one-slide canvas. The slide is shown as an image, with the same text below it.
+
+![CareerCraft business model canvas](evidence/business-model-canvas.jpg)
+
+<table border="1" cellpadding="6" style="border-collapse:collapse;width:100%"><tr><th style="vertical-align:top;text-align:left;width:22%">Key partners</th><td style="vertical-align:top;text-align:left">OpenAI / Anthropic (AI API providers); University career centres and SRCs; Student ambassadors (3 to 5 campuses); Cloud hosting (AWS / Google Cloud); Freelance developers (MVP build)</td></tr><tr><th style="vertical-align:top;text-align:left;width:22%">Key activities</th><td style="vertical-align:top;text-align:left">AI prompt engineering and tuning; Platform development and upkeep; Campus user acquisition; Partnership development</td></tr><tr><th style="vertical-align:top;text-align:left;width:22%">Key resources</th><td style="vertical-align:top;text-align:left">AI API access (about R800 to R1,500 a month); No-code web platform; Ambassador network; Brand and team expertise</td></tr><tr><th style="vertical-align:top;text-align:left;width:22%">Value proposition</th><td style="vertical-align:top;text-align:left">Only full-suite, SA-localised AI career tool; CV, LinkedIn and cover letter on one platform; ATS-optimised documents in under 5 minutes; Priced for students: R49 a month; Zero-sponsor, direct-to-student model</td></tr><tr><th style="vertical-align:top;text-align:left;width:22%">Customer relationships</th><td style="vertical-align:top;text-align:left">Freemium: free tier, then R49 a month premium; Automated, self-service AI documents; WhatsApp community and referrals</td></tr><tr><th style="vertical-align:top;text-align:left;width:22%">Channels</th><td style="vertical-align:top;text-align:left">Instagram and TikTok CV transforms; University WhatsApp and SRC partners; SEO and LinkedIn organic content; Timed to hiring and bursary cycles</td></tr><tr><th style="vertical-align:top;text-align:left;width:22%">Customer segments</th><td style="vertical-align:top;text-align:left">Primary: SA university students (about 1.02M); Secondary: recent graduates, 0 to 2 years (about 563K); Persona "Lerato": 23, final-year BCom; SAM: about 1.6M students and graduates; 3-year target: 3,000 to 10,000 subscribers</td></tr><tr><th style="vertical-align:top;text-align:left;width:22%">Cost structure (startup R10k to R20k)</th><td style="vertical-align:top;text-align:left">AI API R800 to R1,500 a month; MVP development R5k to R10k; Hosting, domain, branding, legal, contingency</td></tr><tr><th style="vertical-align:top;text-align:left;width:22%">Revenue streams</th><td style="vertical-align:top;text-align:left">B2C subscriptions: R49 a month premium tier; Future B2B2C: university and SRC bulk bundles; Year 1: 250 to 800 subscribers; Year 3: 3,000 to 10,000 subscribers</td></tr></table>
+
+[Back to contents](#contents)
+
+---
+<a id="reflections"></a>
+
+## Reflections
+
+All reflections are collected here. Each one is also in its own part further down the page, with the same wording.
+
+<a id="refl-charter"></a>
+
+### Agile Team Charter
+
+CareerCraft has required me to think beyond building individual web pages and consider how separate features contribute to one coherent product. The repository history shows development across authentication, CV creation, GitHub portfolio integration, AI-assisted LinkedIn tools and subscription access. This demonstrates that the product scope expanded through a sequence of changes rather than being delivered as one isolated feature.
+
+One important lesson from this project is the need to balance feature development with reliability and user trust. For a career platform, inaccurate AI-generated information could negatively affect a job seeker's application. Authentication, privacy, subscription enforcement and server-side verification are also important because the platform handles user information and paid access.
+
+The Git history gives me a useful record of implementation activity, but I recognise that a commit alone is not proof of a fully tested feature. My working definition of done therefore needs to include acceptance criteria, testing and evidence of the user journey, not only code changes.
+
+Two examples from my logbook show how the roles in the charter worked in practice. In Sprint 4 (21 to 24 July 2026) I met with Livhuwani, Lerato and Sello to review the lecturer's feedback on Deliverable 2. My stand-up entries record that some backlog items overlapped between team members, so we discussed them until every item had an owner. This showed me that a role title in the charter does not settle who does a task. In future I would set an owner for each backlog item at the start of the sprint. In Sprint 5 (28 to 31 July 2026) the lecturer told us the dark prototype was too dark and hard to read. I delegated the colour revision across the team and coordinated it, and I had to find a bright palette that still fitted the CareerCraft brand. The records are the [Sprint 4 taskboard and logbook](#sprint-4-document) and the [Sprint 5 taskboard and logbook](#sprint-5-document).
+
+(Part: [Agile Team Charter](#charter))
+
+<a id="refl-user-stories"></a>
+
+### User Stories and Tasks
+
+Writing CareerCraft's features as user stories helps me view the platform from the perspective of the people who will use it. Instead of thinking only about pages or code files, I can describe the outcome a job seeker needs, such as saving a CV, selecting relevant GitHub projects or preparing a LinkedIn post.
+
+Breaking stories into smaller tasks also makes the development work easier to reason about. For example, the GitHub portfolio workflow involves retrieving project information, showing project choices and allowing selected projects to be used in career materials. Treating this as one broad feature can hide the smaller steps and dependencies.
+
+The repository history shows that some workflows were refined after their initial implementation. The GitHub project selection changes and the CV saving/template changes are examples of iterative development. A limitation in the current evidence is that the Git history does not show the original user interviews, formal story estimation or a Trello board. I should add those artefacts if I have them, rather than claim that they existed.
+
+A concrete example is the Sprint 4 backlog refinement (21 to 24 July 2026). After reviewing the lecturer's feedback with the team, we improved the user stories, updated the task descriptions and reorganised priorities, then assigned every item to a team member. My stand-up entries note that some items needed more discussion before we shared an understanding of the lecturer's recommendations. This is why I treat stories and ownership as something the team agrees together. I have not yet tested the stories with real students. At the end of Sprint 5 I logged usability testing with real students as the next sprint item. The record is the [Sprint 4 taskboard and logbook](#sprint-4-document).
+
+(Part: [User Stories and Tasks](#user-stories))
+
+<a id="refl-product-backlog"></a>
+
+### Product Backlog
+
+The CareerCraft product backlog helps organise a broad product vision into individual features that can be developed and reviewed. The repository shows that development covered several connected areas, including authentication, CV management, GitHub project selection, LinkedIn assistance and subscription controls.
+
+An important learning point is that priority should not be based only on which feature is interesting to build. Foundational capabilities such as authentication and reliable CV saving affect whether users can trust the platform. Additional AI and portfolio features increase value, but they depend on a stable core experience.
+
+The commit history also shows that backlog items can change as a workflow becomes clearer. For example, the GitHub project selection journey was refined to show selected projects before adding them to a CV. This is evidence of iteration, although the commit history does not reveal the original user feedback or formal reason for the change. I should include those details only if I have the original notes or can accurately explain the decision from my own experience.
+
+My logbook shows two changes to the backlog. In Sprint 4 (21 to 24 July 2026) the team reorganised priorities to align better with the project objectives and assigned an owner to each item. In Sprint 5 (28 to 31 July 2026) the lecturer's feedback on 29 July, that the dark prototype was too dark and hard to read, meant the colour revision had to be done before we could test the prototype with real students. I updated the product backlog to mark the prototyping tasks complete and logged usability testing as the next sprint item. The trade-off was that testing with real students waited until the prototype was readable. The records are the [Sprint 4 taskboard and logbook](#sprint-4-document) and the [Sprint 5 taskboard and logbook](#sprint-5-document).
+
+(Part: [Product Backlog](#product-backlog))
+
+<a id="refl-sprint-backlog"></a>
+
+### Sprint Backlog
+
+CareerCraft's sprint records show a progression from problem framing and business planning into backlog refinement, prototyping, brand development and technical implementation. The documented July and early-August sprints show how lecturer feedback influenced the backlog and design direction. For example, the feedback that the dark prototype was too heavy led to a brighter palette and further attention to contrast and readability.
+
+The later reconstructed sprint records describe the intended technical progression into navigation, authentication, CV editing and persistence, LinkedIn tools, AI integration and subscription/portfolio workflows. These records help explain the product's development, but I need to verify them against original Trello activity, Figma versions and GitHub commits before presenting every detail as confirmed.
+
+My use of Trello was partial. This means I should not imply that every task, daily coordination entry or sprint retrospective was captured in Trello. An improvement is to keep one consistent taskboard for each sprint, link each card to its user story and commit/design evidence, and capture review and retrospective outcomes at the end of the sprint.
+
+I used Trello to refine the product backlog and assign owners in Sprint 4. My daily stand-up entries and taskboard notes for Sprints 4 and 5 are kept in my logbook documents, outside Trello: the [Sprint 4 taskboard and logbook](#sprint-4-document) and the [Sprint 5 taskboard and logbook](#sprint-5-document). Blockers I recorded include limited rehearsal time before the 15 July pitch because of overlapping exam commitments, and shared Figma styles in Sprint 5, which meant colour updates had to be applied carefully so that screens owned by other members were not changed by accident. The team handled the Figma blocker by delegating the colour changes by screen and running an internal walkthrough of all screens on 31 July. The sprint entries after Sprint 5 are still reconstructed and need to be confirmed with the other team members.
+
+(Part: [Sprint Backlog](#sprint-backlog))
+
+<a id="refl-logbook"></a>
+
+### Agile Logbook: reflection
+
+The commit history gives me a timeline of how CareerCraft developed across September 2026. It shows that I worked on several connected product areas and refined features over time. This record is useful because it makes the development process more visible than a final application demonstration alone.
+
+The entries also show why a logbook should capture more than completed code. A commit can show what changed, but it does not explain the original problem, the alternatives considered, the time spent, the blocker encountered or whether the result was tested with a user. Those details are important for understanding my decision-making and learning.
+
+Going forward, I should record the goal before each work session, the tasks selected, the result, any blockers and the next action. I should also keep sprint review and retrospective notes. This would make my planning more transparent and help me compare intended work with actual outcomes.
+
+My Sprint 4 and Sprint 5 stand-up entries are my own record of that work. In Sprint 4 (21 to 24 July 2026) I recorded refining the Trello product backlog with the team and assigning owners, and the problems we met: overlapping tasks, and the need for a shared understanding of the lecturer's recommendations. In Sprint 5 (28 to 31 July 2026) I recorded facilitating sprint planning, presenting the dark prototype to the lecturer on 29 July and hearing that it was too dark and hard to read. I then delegated the colour revision: Lerato researched accessible colours and contrast, Sello updated the CV builder and dashboard screens, Livhuwani updated the job-matching and profile screens, and I coordinated and updated the backlog. The records are the [Sprint 4 taskboard and logbook](#sprint-4-document) and the [Sprint 5 taskboard and logbook](#sprint-5-document). What I would do differently is keep the same daily detail for the later technical sprints, so that the logbook explains the decisions behind the commits and not only their dates.
+
+(Part: [Agile Logbook](#logbook))
+
+<a id="refl-logbook-september"></a>
+
+### Agile Logbook: September entries
+
+**14 September 2026 — Initial platform and core workflows.** The commits for this day set up the repository, the core pages, authentication files with Supabase, the resume editor and the payment and subscription flow at the same time. I did not keep notes on a specific difficulty, so I am not describing one. What I learned is that sign-in, saving and payments depend on each other, so the foundation has to work before more features are added on top.
+
+**15 September 2026 — CV workflow and LinkedIn tools.** The Tech CV concept was replaced by a modular My CV and a prompt builder, which let the CV be built from separate parts instead of one fixed layout. The LinkedIn profile audit, post generator and text-only posts were added the same day. The commit messages do not record why I made the change, so I am not adding a reason beyond what the commits show.
+
+**16 September 2026 — Integration refinement and portfolio functionality.** One of the commits changed the AI integration and its error handling, which shows that calls to the AI provider could fail and needed to be handled. I did not keep notes on the specific failure, so I am not describing one. Sprint 13 on the board, "AI provider hardening and error recovery", covers the same area.
+
+**22 September 2026 — GitHub project selection refinement.** Showing the selected projects before adding them lets the user check the choice before it changes their CV. This commit refines the GitHub project feature from 16 September, so the first version was not treated as final. I have no recorded user feedback asking for this change, so this is a need I anticipated, not one I observed.
+
+**28 September 2026 — Resume options, document generation and subscription access.** These commits add subscription access enforcement together with a custom resume option, tiered layouts and AI document generation, so each new feature also needed an access rule (the live site has Free, Starter and Pro plans). Before release I would test that a free user cannot open paid layouts or features and that a paid user can. That testing is not recorded here.
+
+(Part: [Agile Logbook](#logbook))
+
+<a id="refl-retro"></a>
+
+### Agile Logbook: retrospective
+
+- **What went well during the development period?** The team delivered the pitch on 15 July. In Sprint 5 we turned the lecturer's feedback into a brighter prototype within the same week (29 to 31 July). The September commits record authentication, CV editing and saving, LinkedIn tools and subscription access.
+- **What caused delays or required rework?** Overlapping exam commitments limited rehearsal time before the pitch. Overlapping tasks needed discussion before owners were set in Sprint 4. The dark prototype had to be recoloured in Sprint 5, and shared Figma styles made that slower.
+- **Which feature changed most after initial implementation?** The CV workflow. The Tech CV concept was replaced by the modular My CV and prompt builder on 15 September, and CV saving and template access changed on 16 September. The GitHub project selection was refined again on 22 September.
+- **What did I learn about breaking work into smaller tasks?** In Sprint 4, work was easier to assign once each backlog item was split into tasks with one owner. The overlaps appeared where tasks had not been split clearly.
+- **What one process improvement will I apply next?** I will keep the Trello board and stand-up notes up to date during each sprint, and link each card to its user story and to commit or Figma evidence.
+
+(Part: [Agile Logbook](#logbook))
+
+<a id="refl-logbook-note"></a>
+
+### Agile Logbook: Trello and logbook note
+
+The project logbook and source-code history provide complementary views. The Agile logbook describes planning, collaboration, review and retrospective activity; Git commits provide a separate record of code changes. Connecting the two makes the development process easier to trace, but a code commit should not be treated as proof that a sprint ceremony or user test happened.
+
+My Trello use was partial. I used it to refine the Sprint 4 product backlog and assign owners, and my stand-up entries and taskboard notes are kept in the logbook documents linked above. The blockers I recorded were limited rehearsal time because of overlapping exam commitments, overlapping tasks that needed discussion before ownership was final, and shared Figma styles that made colour updates risky for screens owned by other members. From the planning and review process I learned that the team needs to agree what the lecturer's feedback means before work is assigned.
+
+(Part: [Agile Logbook](#logbook))
+
+<a id="refl-trello"></a>
+
+### Trello Evidence: personal reflection
+
+My answers:
+
+- **Which parts of CareerCraft planning did I track in Trello?** The sprint cards in the evidence folder list the tasks, named owners and acceptance criteria for each sprint. In Sprint 4 I used Trello to refine the product backlog: we improved the user stories, updated task descriptions, reorganised priorities and assigned an owner to every item.
+- **Which parts did I manage through meetings, messages, GitHub, Figma or other tools?** My daily stand-up entries and taskboard notes for Sprints 4 and 5 are in the logbook documents in the evidence folder. Team meetings were used to review the lecturer's feedback and to hold the Sprint 4 backlog review on 23 July. Design work was in Figma, and code changes are recorded in the CareerCraft GitHub commits.
+- **What made Trello useful for the team?** It gave the team one place to see each sprint's tasks, owners and acceptance criteria. In Sprint 4 it let us check that every backlog item had an owner and that the board matched each member's responsibilities.
+- **What information was missing or not consistently updated?** The board shown in this portfolio was rebuilt afterwards from the sprint plan, logbook and repository history, so it was not updated live. The card screenshots show no activity history and do not prove when a card was created or moved. Cards for Sprints 3 and 6 are not provided, and the stand-up entries for sprints other than 4 and 5 are not in the evidence folder.
+- **What would I change to make the board a more reliable Agile evidence source?** I would create the board in the first sprint and update cards as the work happens. I would link each card to its user story and to the commit or Figma evidence, and record the review and retrospective outcome on the card at the end of each sprint.
+
+(Part: [Trello Evidence](#trello-evidence))
+
+[Back to contents](#contents)
+
+---
 <a id="charter"></a>
 
 ## Part 1. Agile Team Charter
@@ -755,99 +1004,9 @@ My answers:
 [Back to contents](#contents)
 
 ---
-<a id="evidence-index"></a>
+<a id="supporting-documents"></a>
 
-## Evidence index: screenshots and documents
-
-Screenshots of Trello sprint cards from the CareerCraft SPRINT BACKLOG list, a screenshot of the CareerCraft brand guidelines page, Sprint 4 and Sprint 5 taskboard and logbook documents, and the business model canvas. Each screenshot shows only what is visible in it: the card title, tasks with named owners, acceptance criteria and the status shown.
-
-All items below are shown on this page. The original files are also in the evidence folder of the repository.
-
-Not yet provided: Sprint 3 and Sprint 6 cards. Related pages: [Trello Evidence](#trello-evidence), [Agile Logbook](#logbook).
-
-<a id="trello-cards"></a>
-
-### Trello sprint cards
-
-#### Sprint 1: Project foundation and problem validation
-
-![Trello card, Sprint 1: Project foundation and problem validation](evidence/sprint-01.jpg)
-
-File: [sprint-01.jpg](evidence/sprint-01.jpg). Linked section: [Sprint Backlog, Sprint 1](#sprint-backlog).
-
-#### Sprint 2: Business model and pitch preparation
-
-![Trello card, Sprint 2: Business model and pitch preparation](evidence/sprint-02.jpg)
-
-File: [sprint-02.jpg](evidence/sprint-02.jpg). Linked section: [Sprint Backlog, Sprint 2](#sprint-backlog).
-
-#### Sprint 4: Backlog refinement and sprint readiness
-
-![Trello card, Sprint 4: Backlog refinement and sprint readiness](evidence/sprint-04.jpg)
-
-File: [sprint-04.jpg](evidence/sprint-04.jpg). Linked section: [Sprint Backlog, Sprint 4](#sprint-backlog).
-
-#### Sprint 5: User-interface prototype and accessibility redesign
-
-![Trello card, Sprint 5: User-interface prototype and accessibility redesign](evidence/sprint-05.jpg)
-
-File: [sprint-05.jpg](evidence/sprint-05.jpg). Linked section: [Sprint Backlog, Sprint 5](#sprint-backlog).
-
-#### Sprint 7: Brand system and responsive design readiness
-
-![Trello card, Sprint 7: Brand system and responsive design readiness](evidence/sprint-07.jpg)
-
-File: [sprint-07.jpg](evidence/sprint-07.jpg). Linked section: [Sprint Backlog, Sprint 7](#sprint-backlog).
-
-#### Sprint 8: Front-end foundation and navigation
-
-![Trello card, Sprint 8: Front-end foundation and navigation](evidence/sprint-08.jpg)
-
-File: [sprint-08.jpg](evidence/sprint-08.jpg). Linked section: [Sprint Backlog, Sprint 8](#sprint-backlog).
-
-#### Sprint 9: Authentication and career-profile foundation
-
-![Trello card, Sprint 9: Authentication and career-profile foundation](evidence/sprint-09.jpg)
-
-File: [sprint-09.jpg](evidence/sprint-09.jpg). Linked section: [Sprint Backlog, Sprint 9](#sprint-backlog).
-
-#### Sprint 10: Modular CV editor and template workflow
-
-![Trello card, Sprint 10: Modular CV editor and template workflow](evidence/sprint-10.jpg)
-
-File: [sprint-10.jpg](evidence/sprint-10.jpg). Linked section: [Sprint Backlog, Sprint 10](#sprint-backlog).
-
-#### Sprint 11: CV persistence and profile retrieval
-
-![Trello card, Sprint 11: CV persistence and profile retrieval](evidence/sprint-11.jpg)
-
-File: [sprint-11.jpg](evidence/sprint-11.jpg). Linked section: [Sprint Backlog, Sprint 11](#sprint-backlog).
-
-#### Sprint 12: LinkedIn AI tools and hosting stabilisation
-
-![Trello card, Sprint 12: LinkedIn AI tools and hosting stabilisation](evidence/sprint-12.jpg)
-
-File: [sprint-12.jpg](evidence/sprint-12.jpg). Linked section: [Sprint Backlog, Sprint 12](#sprint-backlog).
-
-#### Sprint 13: AI provider hardening and error recovery
-
-![Trello card, Sprint 13: AI provider hardening and error recovery](evidence/sprint-13.jpg)
-
-File: [sprint-13.jpg](evidence/sprint-13.jpg). Linked section: [Sprint Backlog, Sprint 13](#sprint-backlog).
-
-#### Sprint 14: Subscription entitlements and portfolio integration
-
-![Trello card, Sprint 14: Subscription entitlements and portfolio integration](evidence/sprint-14.jpg)
-
-File: [sprint-14.jpg](evidence/sprint-14.jpg). Linked section: [Sprint Backlog, Sprint 14](#sprint-backlog).
-
-<a id="brand-guidelines"></a>
-
-### Brand guidelines
-
-![CareerCraft brand guidelines page](evidence/brand-guidelines-page.png)
-
-Top of the CareerCraft Personal Brand Engineering page (mission and vision) at https://careercraft-sa.netlify.app/branding. The brand guidelines section sits below on the same page: logo, colour, typography, voice, imagery, digital standards. Linked section: [Sprint Backlog, Sprint 7](#sprint-backlog).
+## Supporting documents
 
 <a id="sprint-4-document"></a>
 
@@ -956,16 +1115,6 @@ Original file: [sprint-05-taskboard-and-logbook.docx](evidence/sprint-05-taskboa
 <tr><td style="vertical-align:top;text-align:left">Friday</td><td style="vertical-align:top;text-align:left">What are my impediments (or risks or problems)?</td><td style="vertical-align:top;text-align:left">None significant; the team is aligned on the redesign and ready to move into usability testing.</td></tr>
 </table>
 
-
-<a id="business-model-canvas"></a>
-
-### Business model canvas
-
-Original file: [business-model-canvas.pptx](evidence/business-model-canvas.pptx). It is a one-slide canvas. The slide is shown as an image, with the same text below it.
-
-![CareerCraft business model canvas](evidence/business-model-canvas.jpg)
-
-<table border="1" cellpadding="6" style="border-collapse:collapse;width:100%"><tr><th style="vertical-align:top;text-align:left;width:22%">Key partners</th><td style="vertical-align:top;text-align:left">OpenAI / Anthropic (AI API providers); University career centres and SRCs; Student ambassadors (3 to 5 campuses); Cloud hosting (AWS / Google Cloud); Freelance developers (MVP build)</td></tr><tr><th style="vertical-align:top;text-align:left;width:22%">Key activities</th><td style="vertical-align:top;text-align:left">AI prompt engineering and tuning; Platform development and upkeep; Campus user acquisition; Partnership development</td></tr><tr><th style="vertical-align:top;text-align:left;width:22%">Key resources</th><td style="vertical-align:top;text-align:left">AI API access (about R800 to R1,500 a month); No-code web platform; Ambassador network; Brand and team expertise</td></tr><tr><th style="vertical-align:top;text-align:left;width:22%">Value proposition</th><td style="vertical-align:top;text-align:left">Only full-suite, SA-localised AI career tool; CV, LinkedIn and cover letter on one platform; ATS-optimised documents in under 5 minutes; Priced for students: R49 a month; Zero-sponsor, direct-to-student model</td></tr><tr><th style="vertical-align:top;text-align:left;width:22%">Customer relationships</th><td style="vertical-align:top;text-align:left">Freemium: free tier, then R49 a month premium; Automated, self-service AI documents; WhatsApp community and referrals</td></tr><tr><th style="vertical-align:top;text-align:left;width:22%">Channels</th><td style="vertical-align:top;text-align:left">Instagram and TikTok CV transforms; University WhatsApp and SRC partners; SEO and LinkedIn organic content; Timed to hiring and bursary cycles</td></tr><tr><th style="vertical-align:top;text-align:left;width:22%">Customer segments</th><td style="vertical-align:top;text-align:left">Primary: SA university students (about 1.02M); Secondary: recent graduates, 0 to 2 years (about 563K); Persona "Lerato": 23, final-year BCom; SAM: about 1.6M students and graduates; 3-year target: 3,000 to 10,000 subscribers</td></tr><tr><th style="vertical-align:top;text-align:left;width:22%">Cost structure (startup R10k to R20k)</th><td style="vertical-align:top;text-align:left">AI API R800 to R1,500 a month; MVP development R5k to R10k; Hosting, domain, branding, legal, contingency</td></tr><tr><th style="vertical-align:top;text-align:left;width:22%">Revenue streams</th><td style="vertical-align:top;text-align:left">B2C subscriptions: R49 a month premium tier; Future B2B2C: university and SRC bulk bundles; Year 1: 250 to 800 subscribers; Year 3: 3,000 to 10,000 subscribers</td></tr></table>
 
 <a id="evidence-notes"></a>
 
