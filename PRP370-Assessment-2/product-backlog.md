@@ -22,8 +22,8 @@ The backlog below is based on the current CareerCraft repository structure, READ
 | Should | PB-08 | Generate career documents from improved prompts. | US-08 | Implementation recorded; review factual accuracy and edge cases. | [Career document generation](https://github.com/Lwando6/CareerCraft/commit/b6e97ad52e64c4800dd562c25752cb3e11320e36) |
 | Must | PB-09 | Enforce membership and subscription entitlements. | US-09 | Access-control code and database migrations recorded; end-to-end payment/access tests required. | [Subscription access commit](https://github.com/Lwando6/CareerCraft/commit/1eda674abfab99b9c89bcb12dbb527c22bb897f1) |
 | Could | PB-10 | Improve accessibility, responsive behaviour and consistency across journeys. | Multiple | Some responsive and visual refinements recorded; broader usability testing still needed. | [Responsive journey commit](https://github.com/Lwando6/CareerCraft/commit/4e256dd3ec8970a3d353446050723b1e2d796319) |
-| Could | PB-11 | Expand user testing and regression testing across the complete platform. | Multiple | Further evidence required. | [TO ADD: test record] |
-| Could | PB-12 | Improve onboarding and help users understand available tools and plans. | Multiple | Further evidence required. | [TO ADD: feedback or usability record] |
+| Could | PB-11 | Expand user testing and regression testing across the complete platform. | Multiple | Further evidence required. | Not yet available |
+| Could | PB-12 | Improve onboarding and help users understand available tools and plans. | Multiple | Further evidence required. | Not yet available |
 
 ## 3. Prioritisation rationale
 
@@ -59,7 +59,7 @@ Links:
 | PB-E03 | [GitHub project selection refinement](https://github.com/Lwando6/CareerCraft/commit/6e428094c0e942fe67107afbdf6bcf1689704dc2) | Evidence of iterative change to a product feature. |
 | PB-E04 | [Subscription entitlement implementation](https://github.com/Lwando6/CareerCraft/commit/1eda674abfab99b9c89bcb12dbb527c22bb897f1) | Evidence of access-control work. |
 
-**Additional evidence to add:** screenshot/export of the actual product backlog or Trello board, including dates and priority order if available.
+**Additional evidence to add:** a dated export of the product backlog with priority order, if one exists. Trello sprint card screenshots are in the [evidence folder](./evidence/evidence-index.md); that board was reconstructed from the team's sprint plan and records and was not logged live.
 
 ## 6. Reflection — 10%
 
