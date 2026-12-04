@@ -2,7 +2,7 @@
 
 [← Back to PRP370 Assessment 2](../) · [Evidence folder README](./README.md)
 
-Screenshots of Trello sprint cards from the CareerCraft SPRINT BACKLOG list, and a screenshot of the CareerCraft brand guidelines page. Each screenshot shows only what is visible in it: the card title, tasks with named owners, acceptance criteria and the status shown.
+Screenshots of Trello sprint cards from the CareerCraft SPRINT BACKLOG list, a screenshot of the CareerCraft brand guidelines page, Sprint 4 and Sprint 5 taskboard and logbook documents, and the business model canvas. Each screenshot shows only what is visible in it: the card title, tasks with named owners, acceptance criteria and the status shown.
 
 ## Trello sprint cards
 
@@ -22,6 +22,19 @@ Screenshots of Trello sprint cards from the CareerCraft SPRINT BACKLOG list, and
 | [sprint-14.jpg](./sprint-14.jpg) | 14 | Subscription entitlements and portfolio integration | [Sprint Backlog, Sprint 14](../sprint-backlog.md) |
 
 Not yet provided: Sprint 3 and Sprint 6 cards. Related pages: [Trello Evidence](../trello-evidence.md), [Agile Logbook](../agile-logbook.md).
+
+## Sprint taskboard and logbook documents
+
+| File | What it shows | Linked section |
+|---|---|---|
+| [sprint-04-taskboard-and-logbook.docx](./sprint-04-taskboard-and-logbook.docx) | Sprint 4 taskboard (21 to 25 July 2026), the team's four stand-up questions, and daily stand-up entries for 21 to 24 July on backlog refinement and task ownership. | [Sprint Backlog, Sprint 4](../sprint-backlog.md) |
+| [sprint-05-taskboard-and-logbook.docx](./sprint-05-taskboard-and-logbook.docx) | Sprint 5 taskboard (28 to 31 July 2026) and daily stand-up entries for 28 to 31 July on the Figma prototype, the lecturer's feedback and the bright colour palette. | [Sprint Backlog, Sprint 5](../sprint-backlog.md) |
+
+## Business model canvas
+
+| File | What it shows | Linked section |
+|---|---|---|
+| [business-model-canvas.pptx](./business-model-canvas.pptx) | One-slide CareerCraft business model canvas: partners, activities, value proposition, segments, channels, costs and revenue. | [Sprint Backlog, Sprint 2](../sprint-backlog.md) |
 
 ## Brand guidelines
 

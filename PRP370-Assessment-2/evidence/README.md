@@ -8,6 +8,8 @@ This folder holds supporting artefacts from the CareerCraft project. See the [Ev
 
 - Trello sprint card screenshots for Sprints 1, 2, 4, 5, 7, 8, 9, 10, 11, 12, 13 and 14 (`sprint-01.jpg` and so on). Each shows the card title, tasks with named owners, acceptance criteria and status.
 - A screenshot of the CareerCraft brand guidelines page (`brand-guidelines-page.png`), from https://careercraft-sa.netlify.app/branding.
+- Sprint 4 and Sprint 5 taskboard and logbook documents (`sprint-04-taskboard-and-logbook.docx`, `sprint-05-taskboard-and-logbook.docx`), with daily stand-up entries.
+- The CareerCraft business model canvas (`business-model-canvas.pptx`).
 
 **Not yet provided:** Sprint 3 and Sprint 6 cards.
 
@@ -34,7 +36,7 @@ These links support product scope and dated implementation activity. They do not
 - [ ] Screenshot of GitHub project selection in the CV/portfolio flow.
 - [ ] Screenshot of LinkedIn tools or document generation.
 - [ ] Sprint 3 and Sprint 6 Trello cards, if they exist.
-- [ ] Actual sprint planning, review and retrospective records, if they exist.
+- [ ] Actual sprint planning, review and retrospective records for sprints other than 4 and 5, if they exist.
 - [ ] Test notes showing expected result, actual result and any defects found.
 
 ## Suggested filenames
