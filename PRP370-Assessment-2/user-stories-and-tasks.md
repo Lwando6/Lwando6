@@ -49,7 +49,7 @@ The following are task examples derived from the repository structure and implem
 | UST-04 | [LinkedIn profile audit and post generator](https://github.com/Lwando6/CareerCraft/commit/46c80a12313f50030a488c3f963d38c9bc5418f0) | Development of LinkedIn-related user workflows. |
 | UST-05 | [Career document generation](https://github.com/Lwando6/CareerCraft/commit/b6e97ad52e64c4800dd562c25752cb3e11320e36) | Prompt-based document generation work. |
 
-**Additional evidence to add:** screenshots of actual user stories/task cards if Trello or another board was used, plus screenshots showing the completed user journeys. Repository commits are useful evidence of code changes but do not replace visual evidence of the working product.
+**Additional evidence to add:** Trello sprint card screenshots are in the [evidence folder](./evidence/evidence-index.md); that board was reconstructed from the team's sprint plan and records and was not logged live. Screenshots showing the completed user journeys are still to add. Repository commits are useful evidence of code changes but do not replace visual evidence of the working product.
 
 ## 5. Reflection — 10%
 
