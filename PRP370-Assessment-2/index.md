@@ -11,6 +11,7 @@ title: PRP370 Assessment 2
 **Subject:** PRP370 — Project Presentation 3  
 **Assessment:** Assessment 2  
 **Assessment brief period:** 20–27 October 2026
+**Portfolio link:** [https://lwando6.github.io/Lwando6/PRP370-Assessment-2/](https://lwando6.github.io/Lwando6/PRP370-Assessment-2/)
 
 ## Project selected: CareerCraft SA
 
@@ -32,6 +33,7 @@ The artefacts below are based on the project files and dated repository commits.
 | [Sprint Backlog](./sprint-backlog.md) | 10% | 10% |
 | [Agile Logbook](./agile-logbook.md) | 10% | 10% |
 | [Trello Evidence — Partial Use](./trello-evidence.md) | Supporting evidence register | — |
+| [Evidence index](./evidence/evidence-index.md) | Trello sprint card screenshots and brand guidelines page | — |
 | **Total** | **50%** | **50%** |
 
 ## Portfolio approach
@@ -47,13 +49,13 @@ The assessment brief requires four e-portfolio activities:
 
 This is an individual assessment. The portfolio describes my own project work and uses repository history as dated implementation evidence.
 
-The available Git history does not by itself prove formal sprint planning, Trello activity, daily stand-ups, user interviews, task estimates, testing outcomes or retrospective meetings. These are not invented here. Where original records are not yet available, the portfolio identifies information that must be added or verified.
+The available Git history does not by itself prove formal sprint planning, Trello activity, daily stand-ups, user interviews, task estimates, testing outcomes or retrospective meetings. These are not invented here. The Trello board shown in the evidence folder was reconstructed from the team's sprint plan and records. It was not logged live during the sprints. Where original records are not yet available, the portfolio identifies information that must be added or verified.
 
 Reflection sections include drafts and prompts. They must be reviewed and personalised so they accurately represent my own decisions, challenges and learning before submission.
 
 ## Evidence folder
 
-Use the [evidence folder](./evidence/README.md) to organise screenshots, exports, test records and other authentic artefacts. Link each uploaded file from the relevant assessment page.
+The [evidence folder](./evidence/README.md) holds the Trello sprint card screenshots and the brand guidelines page. The [evidence index](./evidence/evidence-index.md) links each file to its sprint.
 
 ## Submission
 
