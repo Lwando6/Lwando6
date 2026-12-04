@@ -70,7 +70,7 @@ Trello sprint card screenshots (Sprints 1, 2, 4, 5, 7 to 14) are listed in the [
 
 **Recorded increment:** Refined Product Backlog, updated priorities/statuses, assigned task ownership and implementation-ready design backlog.
 
-**Trello reference in source logbook:** The 22 July entry identifies “Trello export; ownership record” as an evidence field. The Sprint 4 card (due 24 July) is attached as [sprint-04.jpg](./evidence/sprint-04.jpg). It shows the tasks, owners and acceptance criteria. It does not show activity history, so it does not prove the 22 July date. The 22 July export itself has not been recovered.
+**Trello reference in source logbook:** The 22 July entry identifies “Trello export; ownership record” as an evidence field. The Sprint 4 card (due 24 July) is attached as [sprint-04.jpg](./evidence/sprint-04.jpg). It shows the tasks, owners and acceptance criteria. It does not show activity history, so it does not prove the 22 July date. The Sprint 4 stand-up logbook, with entries for 21 to 24 July including 22 July, is attached as [sprint-04-taskboard-and-logbook.docx](./evidence/sprint-04-taskboard-and-logbook.docx).
 
 ### Sprint 5 — User-interface prototype and accessibility redesign
 
@@ -134,7 +134,7 @@ Trello was used partially, for some planning and taskboard activity. The board i
 | Evidence ID | What to attach | Current status |
 |---|---|---|
 | TR-01 | Trello board screenshot showing board name, lists and cards | To add |
-| TR-02 | Export or screenshots of Sprint 4 backlog refinement/ownership around 22 July | Sprint 4 card attached ([sprint-04.jpg](./evidence/sprint-04.jpg), due 24 July). It shows no activity history, so it does not prove the 22 July date. |
+| TR-02 | Export or screenshots of Sprint 4 backlog refinement/ownership around 22 July | Sprint 4 card attached ([sprint-04.jpg](./evidence/sprint-04.jpg), due 24 July). It shows no activity history, so it does not prove the 22 July date. The Sprint 4 stand-up logbook with a 22 July entry is attached ([docx](./evidence/sprint-04-taskboard-and-logbook.docx)). |
 | TR-03 | Any available Sprint 3, 5 or 6 taskboard screenshots | Sprint 5 card attached ([sprint-05.jpg](./evidence/sprint-05.jpg)). Sprints 3 and 6 not provided. |
 | TR-04 | Trello activity/card history with dates and members, if available | Not available. The board was reconstructed. |
 | TR-05 | Any later/earlier cards that link sprint work to CareerCraft implementation | To add if available |
@@ -168,7 +168,7 @@ Evidence to include for this criterion:
 
 ## 8. Reflection — 10%
 
-### Reflection draft — review and personalise
+### Reflection
 
 CareerCraft's sprint records show a progression from problem framing and business planning into backlog refinement, prototyping, brand development and technical implementation. The documented July and early-August sprints show how lecturer feedback influenced the backlog and design direction. For example, the feedback that the dark prototype was too heavy led to a brighter palette and further attention to contrast and readability.
 
@@ -176,18 +176,18 @@ The later reconstructed sprint records describe the intended technical progressi
 
 My use of Trello was partial. This means I should not imply that every task, daily coordination entry or sprint retrospective was captured in Trello. An improvement is to keep one consistent taskboard for each sprint, link each card to its user story and commit/design evidence, and capture review and retrospective outcomes at the end of the sprint.
 
-**Personalise before submission:** explain which Trello activities you personally used, what was tracked outside Trello, one real blocker you experienced and how the team addressed it. Confirm the sprint entries with the other team members before signing off the reconstructed sections.
+I used Trello to refine the product backlog and assign owners in Sprint 4. My daily stand-up entries and taskboard notes for Sprints 4 and 5 are kept in my logbook documents, outside Trello: the [Sprint 4 taskboard and logbook](./evidence/sprint-04-taskboard-and-logbook.docx) and the [Sprint 5 taskboard and logbook](./evidence/sprint-05-taskboard-and-logbook.docx). Blockers I recorded include limited rehearsal time before the 15 July pitch because of overlapping exam commitments, and shared Figma styles in Sprint 5, which meant colour updates had to be applied carefully so that screens owned by other members were not changed by accident. The team handled the Figma blocker by delegating the colour changes by screen and running an internal walkthrough of all screens on 31 July. The sprint entries after Sprint 5 are still reconstructed and need to be confirmed with the other team members.
 
 ## 9. Final verification checklist
 
 - [x] Confirm the team member names, roles and responsibilities (names as confirmed by Lwandile; roles per the approved Agile Team Charter).
 - [x] Attach the available Trello sprint card screenshots (12 of 14; Sprints 3 and 6 outstanding).
-- [x] Sprint 4: card attached (due 24 July). The 22 July export referenced in the source logbook was not recovered.
+- [x] Sprint 4: card attached (due 24 July). The Sprint 4 logbook with stand-up entries for 21 to 24 July, including 22 July, is attached ([docx](./evidence/sprint-04-taskboard-and-logbook.docx)).
 - [ ] Confirm reconstructed sprint dates, task owners and outcomes with the team.
 - [ ] Add Figma links/screenshots for prototype and brand work.
 - [ ] Add relevant CareerCraft commit links and product screenshots.
 - [ ] Mark acceptance criteria Met, Partially Met or Carried Over based on actual evidence.
-- [ ] Complete the reflection in my own words.
+- [x] Reflection added, based on the Sprint 4 and Sprint 5 taskboard and logbook records.
 - [ ] Remove any statement that cannot be supported.
 
 ---

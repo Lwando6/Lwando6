@@ -96,7 +96,7 @@ The following repository artefacts provide initial evidence of project scope and
 
 ## 8. Reflection — 10%
 
-### Reflection draft for personal review
+### Reflection
 
 CareerCraft has required me to think beyond building individual web pages and consider how separate features contribute to one coherent product. The repository history shows development across authentication, CV creation, GitHub portfolio integration, AI-assisted LinkedIn tools and subscription access. This demonstrates that the product scope expanded through a sequence of changes rather than being delivered as one isolated feature.
 
@@ -104,7 +104,7 @@ One important lesson from this project is the need to balance feature developmen
 
 The Git history gives me a useful record of implementation activity, but I recognise that a commit alone is not proof of a fully tested feature. My working definition of done therefore needs to include acceptance criteria, testing and evidence of the user journey, not only code changes.
 
-**Before submission:** revise this draft so it accurately describes your own decisions, challenges and learning. Add a specific example of a feature you personally tested, a problem you encountered and how you responded.
+Two examples from my logbook show how the roles in the charter worked in practice. In Sprint 4 (21 to 24 July 2026) I met with Livhuwani, Lerato and Sello to review the lecturer's feedback on Deliverable 2. My stand-up entries record that some backlog items overlapped between team members, so we discussed them until every item had an owner. This showed me that a role title in the charter does not settle who does a task. In future I would set an owner for each backlog item at the start of the sprint. In Sprint 5 (28 to 31 July 2026) the lecturer told us the dark prototype was too dark and hard to read. I delegated the colour revision across the team and coordinated it, and I had to find a bright palette that still fitted the CareerCraft brand. The records are the [Sprint 4 taskboard and logbook](./evidence/sprint-04-taskboard-and-logbook.docx) and the [Sprint 5 taskboard and logbook](./evidence/sprint-05-taskboard-and-logbook.docx).
 
 ## 9. Connection to other artefacts
 

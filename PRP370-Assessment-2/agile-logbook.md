@@ -93,7 +93,7 @@ The linked Git commits are primary evidence of dated repository changes. To stre
 
 ## 5. Reflection — 10%
 
-### Reflection draft for personal review
+### Reflection
 
 The commit history gives me a timeline of how CareerCraft developed across September 2026. It shows that I worked on several connected product areas and refined features over time. This record is useful because it makes the development process more visible than a final application demonstration alone.
 
@@ -101,7 +101,7 @@ The entries also show why a logbook should capture more than completed code. A c
 
 Going forward, I should record the goal before each work session, the tasks selected, the result, any blockers and the next action. I should also keep sprint review and retrospective notes. This would make my planning more transparent and help me compare intended work with actual outcomes.
 
-**Before submission:** add your own account of the challenges you faced, decisions you made and what you would do differently. The current repository history does not provide enough information to write those personal details on your behalf.
+My Sprint 4 and Sprint 5 stand-up entries are my own record of that work. In Sprint 4 (21 to 24 July 2026) I recorded refining the Trello product backlog with the team and assigning owners, and the problems we met: overlapping tasks, and the need for a shared understanding of the lecturer's recommendations. In Sprint 5 (28 to 31 July 2026) I recorded facilitating sprint planning, presenting the dark prototype to the lecturer on 29 July and hearing that it was too dark and hard to read. I then delegated the colour revision: Lerato researched accessible colours and contrast, Sello updated the CV builder and dashboard screens, Livhuwani updated the job-matching and profile screens, and I coordinated and updated the backlog. The records are the [Sprint 4 taskboard and logbook](./evidence/sprint-04-taskboard-and-logbook.docx) and the [Sprint 5 taskboard and logbook](./evidence/sprint-05-taskboard-and-logbook.docx). What I would do differently is keep the same daily detail for the later technical sprints, so that the logbook explains the decisions behind the commits and not only their dates.
 
 ## 6. Retrospective prompts to complete
 
@@ -129,7 +129,7 @@ The source CareerCraft Agile Team Logbook records four initiation weeks followed
 
 ### Trello usage
 
-Trello was used partially. The source logbook references a Trello export and ownership record for the 22 July Sprint 4 backlog-refinement activity. The Sprint 4 card (due 24 July) is attached as [sprint-04.jpg](./evidence/sprint-04.jpg). It does not show activity history, so it does not prove the 22 July date. The 22 July export itself has not been recovered.
+Trello was used partially. The source logbook references a Trello export and ownership record for the 22 July Sprint 4 backlog-refinement activity. The Sprint 4 card (due 24 July) is attached as [sprint-04.jpg](./evidence/sprint-04.jpg). It does not show activity history, so it does not prove the 22 July date. The Sprint 4 stand-up logbook, with entries for 21 to 24 July including 22 July, is attached as [sprint-04-taskboard-and-logbook.docx](./evidence/sprint-04-taskboard-and-logbook.docx).
 
 See [Trello Evidence — Partial Use](./trello-evidence.md) for the evidence register and upload checklist.
 
@@ -147,4 +147,4 @@ These roles match the approved Agile Team Charter (4 May 2026). The names use th
 
 The project logbook and source-code history provide complementary views. The Agile logbook describes planning, collaboration, review and retrospective activity; Git commits provide a separate record of code changes. Connecting the two makes the development process easier to trace, but a code commit should not be treated as proof that a sprint ceremony or user test happened.
 
-**Before submission:** add personal details about your actual Trello use, what was recorded elsewhere, a real blocker and what you learned from the team's planning and review process.
+My Trello use was partial. I used it to refine the Sprint 4 product backlog and assign owners, and my stand-up entries and taskboard notes are kept in the logbook documents linked above. The blockers I recorded were limited rehearsal time because of overlapping exam commitments, overlapping tasks that needed discussion before ownership was final, and shared Figma styles that made colour updates risky for screens owned by other members. From the planning and review process I learned that the team needs to agree what the lecturer's feedback means before work is assigned.

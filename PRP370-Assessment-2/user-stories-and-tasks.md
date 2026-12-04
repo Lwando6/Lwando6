@@ -53,7 +53,7 @@ The following are task examples derived from the repository structure and implem
 
 ## 5. Reflection — 10%
 
-### Reflection draft for personal review
+### Reflection
 
 Writing CareerCraft's features as user stories helps me view the platform from the perspective of the people who will use it. Instead of thinking only about pages or code files, I can describe the outcome a job seeker needs, such as saving a CV, selecting relevant GitHub projects or preparing a LinkedIn post.
 
@@ -61,7 +61,7 @@ Breaking stories into smaller tasks also makes the development work easier to re
 
 The repository history shows that some workflows were refined after their initial implementation. The GitHub project selection changes and the CV saving/template changes are examples of iterative development. A limitation in the current evidence is that the Git history does not show the original user interviews, formal story estimation or a Trello board. I should add those artefacts if I have them, rather than claim that they existed.
 
-**Before submission:** personalise this reflection with one actual example of a user need you identified, how you decided on its acceptance criteria, and what changed after you tested or reviewed it.
+A concrete example is the Sprint 4 backlog refinement (21 to 24 July 2026). After reviewing the lecturer's feedback with the team, we improved the user stories, updated the task descriptions and reorganised priorities, then assigned every item to a team member. My stand-up entries note that some items needed more discussion before we shared an understanding of the lecturer's recommendations. This is why I treat stories and ownership as something the team agrees together. I have not yet tested the stories with real students. At the end of Sprint 5 I logged usability testing with real students as the next sprint item. The record is the [Sprint 4 taskboard and logbook](./evidence/sprint-04-taskboard-and-logbook.docx).
 
 ## 6. Connection to the backlogs
 

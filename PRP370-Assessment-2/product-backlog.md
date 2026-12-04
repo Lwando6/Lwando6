@@ -63,7 +63,7 @@ Links:
 
 ## 6. Reflection — 10%
 
-### Reflection draft for personal review
+### Reflection
 
 The CareerCraft product backlog helps organise a broad product vision into individual features that can be developed and reviewed. The repository shows that development covered several connected areas, including authentication, CV management, GitHub project selection, LinkedIn assistance and subscription controls.
 
@@ -71,7 +71,7 @@ An important learning point is that priority should not be based only on which f
 
 The commit history also shows that backlog items can change as a workflow becomes clearer. For example, the GitHub project selection journey was refined to show selected projects before adding them to a CV. This is evidence of iteration, although the commit history does not reveal the original user feedback or formal reason for the change. I should include those details only if I have the original notes or can accurately explain the decision from my own experience.
 
-**Before submission:** add one example of a feature you deliberately delayed or reprioritised, why you made that choice, and what trade-off it involved.
+My logbook shows two changes to the backlog. In Sprint 4 (21 to 24 July 2026) the team reorganised priorities to align better with the project objectives and assigned an owner to each item. In Sprint 5 (28 to 31 July 2026) the lecturer's feedback on 29 July, that the dark prototype was too dark and hard to read, meant the colour revision had to be done before we could test the prototype with real students. I updated the product backlog to mark the prototyping tasks complete and logged usability testing as the next sprint item. The trade-off was that testing with real students waited until the prototype was readable. The records are the [Sprint 4 taskboard and logbook](./evidence/sprint-04-taskboard-and-logbook.docx) and the [Sprint 5 taskboard and logbook](./evidence/sprint-05-taskboard-and-logbook.docx).
 
 ## 7. Connection to sprint planning
 
