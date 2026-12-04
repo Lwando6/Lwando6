@@ -21,6 +21,8 @@ This section provides access to my individual PRP370 Assessment 2 portfolio. It 
 
 **[Open the PRP370 Assessment 2 Portfolio](./PRP370-Assessment-2/)**
 
+Live site: [https://lwando6.github.io/Lwando6/PRP370-Assessment-2/](https://lwando6.github.io/Lwando6/PRP370-Assessment-2/)
+
 The portfolio is organised around the five assessment areas:
 
 1. [Agile Team Charter](./PRP370-Assessment-2/agile-team-charter.md)
